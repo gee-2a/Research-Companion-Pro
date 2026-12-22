@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pymupdf>=1.24
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+numpy>=1.26
+numpy<2; platform_system == "Darwin" and platform_machine == "x86_64"
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+pydantic-settings>=2.3
+httpx>=0.27
+python-dotenv>=1.0
+pytest>=8.0

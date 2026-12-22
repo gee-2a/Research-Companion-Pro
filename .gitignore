@@ -1,0 +1,29 @@
+# Python environments, bytecode, and test caches
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Generated app data (uploaded documents and vector indexes)
+backend/storage/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+
+# Local editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
